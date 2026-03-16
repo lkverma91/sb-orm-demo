@@ -29,5 +29,11 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.env
+
 ### VS Code ###
 .vscode/

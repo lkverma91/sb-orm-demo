@@ -1,0 +1,21 @@
+package com.example.sb_orm_demo.mapper;
+
+import com.example.sb_orm_demo.dto.CourseDTO;
+import com.example.sb_orm_demo.dto.StudentDTO;
+import com.example.sb_orm_demo.dto.UsersDto;
+import com.example.sb_orm_demo.entity.Course;
+import com.example.sb_orm_demo.entity.Student;
+import com.example.sb_orm_demo.entity.User;
+import org.mapstruct.Mapper;
+
+@Mapper(componentModel = "spring")
+public interface ApplicationMapper {
+    UsersDto toDto(User user);
+    User toEntity(UsersDto userDto);
+
+    StudentDTO toDto(Student student);
+    Student toEntity(StudentDTO studentDto);
+
+    CourseDTO toDto(Course course);
+    Course toEntity(CourseDTO courseDto);
+}
